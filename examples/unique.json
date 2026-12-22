@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "questions": [],
+  "objective": "Dodaj opcję --unique do licznika tekstu.",
+  "scope": "W app.py dodaj opcjonalne pole unique_words i opisz je w README.md.",
+  "non_goals": "Nie usuwaj interpunkcji i nie zmieniaj istniejących pól.",
+  "context": "Program wypisuje jeden obiekt JSON. Słowa są rozdzielone białymi znakami.",
+  "constraints": "Użyj biblioteki standardowej Pythona i str.casefold() do porównywania słów.",
+  "acceptance": "Bez flagi wynik pozostaje bez zmian. Z flagą --unique tekst 'Kot kot KOT!' daje unique_words równe 2, a pusty tekst daje 0.",
+  "deliverables": "Zmiana w app.py i przykład uruchomienia w README.md.",
+  "dependencies": [],
+  "complexity": "small",
+  "validation": "Jeśli polityka pozwala na wykonanie, sprawdź oba przykłady z flagą i bez niej. Przy włączonych testach uruchom python -m unittest discover -s tests -v."
+}

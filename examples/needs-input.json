@@ -1,0 +1,8 @@
+{
+  "status": "needs-input",
+  "objective": "Dodaj do wyniku szacowany czas czytania.",
+  "questions": [
+    "Ile słów na minutę przyjąć?",
+    "W jakiej jednostce podać czas i jak go zaokrąglać?"
+  ]
+}
