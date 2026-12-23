@@ -13,6 +13,21 @@ python -m unittest discover -s tests -v
 Program liczy znaki razem ze spacjami, słowa rozdzielone białymi znakami
 i wiersze według `str.splitlines()`. Pusty tekst daje trzy zera.
 
+## Liczenie unikalnych słów
+
+Opcjonalna flaga `--unique` dodaje do wyniku JSON pole `unique_words`
+z liczbą unikalnych słów. Program porównuje słowa za pomocą `str.casefold()`,
+nie rozróżniając wielkości liter. Interpunkcja pozostaje częścią słowa,
+dlatego `Kot` i `kot` są tym samym słowem, ale `KOT!` jest innym.
+
+```powershell
+python app.py --unique "Kot kot KOT!"
+# {"characters": 12, "words": 3, "lines": 1, "unique_words": 2}
+```
+
+Dla pustego tekstu `unique_words` wynosi `0`. Bez flagi `--unique`
+program nie dodaje tego pola do wyniku.
+
 ## Testowanie z AI Orchestrator
 
 W panelu **Set up project** wskaż katalog tego repozytorium, gałąź `main`
